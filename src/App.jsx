@@ -345,7 +345,7 @@ export default function App() {
           <p><a href="/apps/">Browse Android apps and play Moovendhar online →</a></p>
         </div>
         <div className="home-products-grid">
-          <article><h3>Cookly App</h3><p>A global food-sharing platform designed to bring people and food communities together.</p></article>
+          <article><img loading="lazy" src="/apps/cooklyhub.png" width="66" height="66" alt="" /><h3>CooklyHub</h3><p>Find recipes from around the world, try a new dish at home and share your own recipes with the CooklyHub community.</p><a href="https://www.cooklyhub.com/">Explore CooklyHub →</a></article>
 <article><img loading="lazy" src="/apps/29.webp" width="66" height="66" alt="" /><h3>Moovendhar: Three Tamil Crowns</h3><p>Explore the Chola, Pandya and Chera kingdoms in Tamil or English. Each of the 27 illustrated chapters has two adventures and smaller surprises.</p><a href="/apps/moovendhar/">Explore Moovendhar →</a></article>
 <article><img loading="lazy" src="/apps/com.emergent.kingdomquest.mh9gg7.jpeg" width="66" height="66" alt="" /><h3>Kingdom Quest: Match 3 Puzzles</h3><p>Solve match-three boards with a personal touch. Make characters from photos and explore themed festival packs.</p><a href="/apps/kingdom-quest/">Explore Kingdom Quest →</a></article>
 <article><img loading="lazy" src="/apps/com.aicodeverse.app.png" width="66" height="66" alt="" /><h3>CodeVerse AI: GPT &amp; AI Tools</h3><p>Explore AI tools for construction, agriculture, finance and learning in a single Android app.</p><a href="/apps/codeverse-ai/">Explore CodeVerse AI →</a></article>

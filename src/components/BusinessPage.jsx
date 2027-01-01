@@ -205,8 +205,8 @@ const PAGE_CONTENT = {
     capabilities: [],
     sections: [
       {
-        title: "Cookly App",
-        text: "A global food-sharing platform designed to connect people through food and community.",
+        title: "CooklyHub",
+        text: "Discover recipes from around the world and share your own dishes with the CooklyHub community.",
       },
       {
         title: "Staffly App",
