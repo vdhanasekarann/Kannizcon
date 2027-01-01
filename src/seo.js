@@ -1,4 +1,4 @@
-const SITE_URL = "https://www.kannizconites.com";
+const SITE_URL = "https://kannizcon.com";
 
 function setMeta(attribute, key, content) {
   let element = document.head.querySelector(`meta[${attribute}="${key}"]`);

@@ -3328,3 +3328,7 @@ body {
     padding: 9px 14px;
   }
 }
+.home-products-grid article img{object-fit:cover;border-radius:16px;margin-bottom:15px}
+.home-products-grid article:has(a[href="/apps/moovendhar/"]){background:linear-gradient(135deg,#05363a,#175750);color:white}
+.home-products-grid article:has(a[href="/apps/moovendhar/"]) :is(h3,p,a){color:white}
+.home-products .section-heading a{color:#005fb4}

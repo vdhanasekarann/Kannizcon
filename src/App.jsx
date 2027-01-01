@@ -341,14 +341,16 @@ export default function App() {
       <section className="home-products" aria-labelledby="home-products-title">
         <div className="section-heading">
           <p className="section-eyebrow">OUR PRODUCTS</p>
-          <h2 id="home-products-title">Ideas shaped into useful digital products</h2>
-          <p>Kannizcon product concepts span AI, workforce operations, food sharing, learning, and compliance workflows.</p>
+          <h2 id="home-products-title">Apps and games by Kannizcon</h2>
+          <p><a href="/apps/">Browse Android apps and play Moovendhar online →</a></p>
         </div>
         <div className="home-products-grid">
           <article><h3>Cookly App</h3><p>A global food-sharing platform designed to bring people and food communities together.</p></article>
-          <article><h3>Staffly App</h3><p>A SaaS platform for staff operations, workforce coordination, and operational management.</p></article>
-          <article><h3>CodeVerse AI</h3><p>An AI-enabled enterprise workflow and automation ecosystem with GPT and AI tools.</p><a href="https://www.aicodeverse.com/" target="_blank" rel="noreferrer">Visit CodeVerse AI <span aria-hidden="true">↗</span></a></article>
-          <article><h3>Kingdon Quest</h3><p>A digital product in Kannizcon’s portfolio.</p></article>
+<article><img loading="lazy" src="/apps/29.webp" width="66" height="66" alt="" /><h3>Moovendhar: Three Tamil Crowns</h3><p>Explore the Chola, Pandya and Chera kingdoms in Tamil or English. Each of the 27 illustrated chapters has two adventures and smaller surprises.</p><a href="/apps/moovendhar/">Explore Moovendhar →</a></article>
+<article><img loading="lazy" src="/apps/com.emergent.kingdomquest.mh9gg7.jpeg" width="66" height="66" alt="" /><h3>Kingdom Quest: Match 3 Puzzles</h3><p>Solve match-three boards with a personal touch. Make characters from photos and explore themed festival packs.</p><a href="/apps/kingdom-quest/">Explore Kingdom Quest →</a></article>
+<article><img loading="lazy" src="/apps/com.aicodeverse.app.png" width="66" height="66" alt="" /><h3>CodeVerse AI: GPT &amp; AI Tools</h3><p>Explore AI tools for construction, agriculture, finance and learning in a single Android app.</p><a href="/apps/codeverse-ai/">Explore CodeVerse AI →</a></article>
+<article><img loading="lazy" src="/apps/com.legends.doomsday.png" width="66" height="66" alt="" /><h3>Legends Doomsday</h3><p>Pick from sixteen original heroes and take on enemies that range from dinosaurs to alien invaders.</p><a href="/apps/legends-doomsday/">Explore Legends Doomsday →</a></article>
+<article><img loading="lazy" src="/apps/com.worksphere.app.png" width="66" height="66" alt="" /><h3>Staffly: GST Billing, POS &amp; HR</h3><p>Create a GST invoice at checkout, keep track of stock and see who is on shift without moving between separate tools.</p><a href="/apps/staffly/">Explore Staffly →</a></article>
           <article><h3>TaxMastry</h3><p>A compliance automation platform designed to support CA operations.</p></article>
         </div>
       </section>
