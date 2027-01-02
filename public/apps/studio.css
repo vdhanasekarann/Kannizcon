@@ -7,3 +7,4 @@
 .related p{color:#435870;margin:.4rem 0;font-weight:400}
 .related a:hover{outline:2px solid #115795;text-decoration:none}
 @media(max-width:540px){.related img{float:none;width:60px;height:60px;margin-bottom:.5rem}}
+.share-app{margin:14px 0 0 4px;border:1px solid currentColor;border-radius:14px;background:transparent;color:white;cursor:pointer;padding:13px 18px;font:inherit;font-weight:650}.share-app:hover{background:#ffffff1f}
